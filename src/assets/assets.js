@@ -71,12 +71,44 @@ const assets = {
 export default assets
 
 export const teamData = [
-  { name: 'Haley Carter', title: 'CEO & founder', image: 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200' },
-  { name: 'James Walker', title: 'Ads manager', image: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200' },
-  { name: 'Jessica Morgan', title: 'Vice president', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&h=200&auto=format&fit=crop' },
-  { name: 'Ashley Bennett', title: 'Marketing & sales', image: 'https://randomuser.me/api/portraits/women/10.jpg' },
-  { name: 'Emily Parker', title: 'Content marketer', image: 'https://randomuser.me/api/portraits/women/11.jpg' },
-  { name: 'Ryan Mitchell', title: 'Content writer', image: 'https://randomuser.me/api/portraits/men/9.jpg' },
-  { name: 'Megan Brooks', title: 'Performance manager', image: 'https://randomuser.me/api/portraits/women/12.jpg' },
-  { name: 'Amber Foster', title: 'Senior writer', image: 'https://randomuser.me/api/portraits/women/14.jpg' },
+  {
+    name: 'Leadership',
+    title: 'CEO & Founder',
+    image: 'https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=400'
+  },
+  {
+    name: 'Marketing Team',
+    title: 'Marketing Manager',
+    image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=400'
+  },
+  {
+    name: 'Content Team',
+    title: 'Content Strategist',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=400'
+  },
+  {
+    name: 'Sales Department',
+    title: 'Sales Specialist',
+    image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=400'
+  },
+  {
+    name: 'Creative Team',
+    title: 'UI/UX Designers',
+    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=400'
+  },
+  {
+    name: 'Development Team',
+    title: 'Web Developers',
+    image: 'https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=400'
+  },
+  {
+    name: 'Performance Team',
+    title: 'Performance Managers',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=400'
+  },
+  {
+    name: 'Content Writers',
+    title: 'Senior Writers',
+    image: 'https://images.unsplash.com/photo-1483058712412-4245e9b90334?q=80&w=400'
+  }
 ]
